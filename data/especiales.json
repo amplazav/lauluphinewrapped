@@ -1,0 +1,51 @@
+{
+  "mansion": {
+    "title": "Mensajes desde la mansión",
+    "posters": [
+      {
+        "image": "./assets/poster-1.jpg",
+        "alt": "Póster antiguo de la mansión, 1"
+      },
+      {
+        "image": "./assets/poster-2.jpg",
+        "alt": "Póster antiguo de la mansión, 2"
+      },
+      {
+        "image": "./assets/poster-3.jpg",
+        "alt": "Póster antiguo de la mansión, 3"
+      },
+      {
+        "image": "./assets/poster-4.jpg",
+        "alt": "Póster antiguo de la mansión, 4"
+      }
+    ]
+  },
+  "birthday": {
+    "title": "¡Feliz cumpleaños, Maii!",
+    "portrait": {
+      "image": "./assets/maii.jpg",
+      "alt": "Retrato antiguo de Maii"
+    },
+    "cake": {
+      "image": "./assets/pastel.png",
+      "alt": "Pastel de cumpleaños"
+    },
+    "message": "Que cumplas muchos más. Con cariño, la comunidad",
+    "cancionUrl": "https://www.youtube.com/watch?v=cHuayVCSFWs&list=RDcHuayVCSFWs&start_radio=1"
+  },
+  "achievement": {
+    "title": "Logro desbloqueado",
+    "image": "./assets/placa.png",
+    "alt": "Placa del logro desbloqueado",
+    "message": "Alexis, nivel 50 de fan. Gracias por estar en cada directo, cuidar el chat y ser parte de esta historia"
+  },
+  "newYear": {
+    "title": "¡Feliz 2027!",
+    "message": "Que este nuevo año te traiga todo lo que sueñas: más risas, más metas cumplidas y muchos momentos para recordar. Que todo se cumpla, Lau. Aquí seguiremos, acompañándote en cada directo. Con cariño, tu comunidad"
+  },
+  "closingCover": {
+    "image": "./assets/contraportada.png",
+    "alt": "Contraportada del libro"
+  },
+  "closingTitle": "Fin del capítulo 2026"
+}

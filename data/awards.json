@@ -1,0 +1,41 @@
+{
+  "title": "Premios de la comunidad",
+  "items": [
+    {
+      "category": "El más iconic",
+      "description": "No necesita esforzarse para llamar la atención. Sus frases, ocurrencias y momentos ya son parte de la historia del stream.",
+      "finalistas": ["Prueba Luna", "Prueba Estrella", "Prueba Sol"],
+      "ganador": "Prueba Estrella"
+    },
+    {
+      "category": "El más infiel",
+      "description": "Tiene más romances que horas de stream. Su corazón tiene más temporadas que una serie de Netflix.",
+      "finalistas": ["Prueba Rosa", "Prueba Lirio", "Prueba Jazmín"],
+      "ganador": "Prueba Rosa"
+    },
+    {
+      "category": "El más fiel al stream",
+      "description": "Puede pasar lo que sea, pero esta persona siempre encuentra la forma de aparecer por el chat.",
+      "finalistas": ["Prueba Nube", "Prueba Cielo", "Prueba Brisa"],
+      "ganador": "Prueba Brisa"
+    },
+    {
+      "category": "El más hater",
+      "description": "Siempre tiene algo que criticar. Si no está tirando hate, probablemente está pensando qué criticar después.",
+      "finalistas": ["Prueba Trueno", "Prueba Rayo", "Prueba Niebla"],
+      "ganador": "Prueba Rayo"
+    },
+    {
+      "category": "El más desaparecido",
+      "description": "Aparece cada tanto para recordar que sigue vivo y después vuelve a desaparecer misteriosamente.",
+      "finalistas": ["Prueba Eco", "Prueba Sombra", "Prueba Humo"],
+      "ganador": "Prueba Humo"
+    },
+    {
+      "category": "El agente del caos",
+      "description": "Cuando todo está tranquilo, aparece esta persona y en cuestión de segundos el chat se convierte en un circo.",
+      "finalistas": ["Prueba Chispa", "Prueba Cometa", "Prueba Torbellino"],
+      "ganador": "Prueba Torbellino"
+    }
+  ]
+}

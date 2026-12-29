@@ -1,0 +1,97 @@
+.is-ready .book-cover__shimmer {
+  animation: cover-shine 5.8s 1.2s ease-in-out infinite;
+}
+
+.ambient-petal {
+  animation: petal-glow 4s var(--delay) ease-in-out infinite alternate;
+}
+
+.ambient-butterfly::before,
+.ambient-butterfly::after {
+  animation: butterfly-wing .55s var(--delay) ease-in-out infinite alternate;
+}
+
+.scene--welcome h1 {
+  text-shadow: 0 2px 0 rgb(255 255 255 / 55%);
+}
+
+.scene--welcome h1 strong {
+  background: linear-gradient(100deg, var(--rose-deep), var(--gold), var(--rose-deep));
+  background-size: 220% auto;
+  background-clip: text;
+  color: transparent;
+  animation: title-glimmer 7s linear infinite;
+}
+
+.stat-illustration {
+  animation: ornament-turn 34s linear infinite;
+}
+
+.stat-illustration__flower {
+  animation: flower-breathe 4s ease-in-out infinite alternate;
+}
+
+.game-card__frame {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.game-card:hover .game-card__frame {
+  box-shadow: inset 0 0 0 2px #fff8e4, 0 8px 19px rgb(98 69 46 / 22%);
+  transform: translateY(-3px) rotate(-1deg);
+}
+
+.scene--graveyard .game-card__image {
+  filter: grayscale(.76) saturate(.52);
+}
+
+.award-card__flower,
+.game-overview__flower {
+  animation: flower-breathe 3.6s ease-in-out infinite alternate;
+}
+
+.loading-orbit {
+  animation: orbit 1.4s linear infinite;
+}
+
+.community-greeting-dialog[open] {
+  animation: dialog-arrive .35s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes cover-shine {
+  0%, 34% { transform: translateX(0) rotate(24deg); opacity: 0; }
+  42% { opacity: .85; }
+  58% { transform: translateX(740%) rotate(24deg); opacity: 0; }
+  100% { transform: translateX(740%) rotate(24deg); opacity: 0; }
+}
+
+@keyframes petal-glow {
+  from { opacity: .2; }
+  to { opacity: .76; }
+}
+
+@keyframes butterfly-wing {
+  from { scale: 1 .88; }
+  to { scale: 1 .68; }
+}
+
+@keyframes title-glimmer {
+  to { background-position: 220% center; }
+}
+
+@keyframes ornament-turn {
+  to { rotate: 360deg; }
+}
+
+@keyframes flower-breathe {
+  from { transform: scale(.96); }
+  to { transform: scale(1.05); }
+}
+
+@keyframes orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dialog-arrive {
+  from { opacity: 0; transform: translateY(10px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}

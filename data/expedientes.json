@@ -1,0 +1,36 @@
+{
+  "title": "Archivos del 2026",
+  "subtitle": "Gracias por todo",
+  "items": [
+    {
+      "number": 1,
+      "image": "assets/expediente-1.jpg",
+      "title": "",
+      "note": ""
+    },
+    {
+      "number": 2,
+      "image": "assets/expediente-2.jpg",
+      "title": "",
+      "note": ""
+    },
+    {
+      "number": 3,
+      "image": "assets/expediente-3.jpg",
+      "title": "",
+      "note": ""
+    },
+    {
+      "number": 4,
+      "image": "assets/expediente-4.jpg",
+      "title": "",
+      "note": ""
+    },
+    {
+      "number": 5,
+      "image": "assets/expediente-5.jpg",
+      "title": "",
+      "note": ""
+    }
+  ]
+}

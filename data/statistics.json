@@ -1,0 +1,54 @@
+{
+  "title": "Tu año en números",
+  "items": [
+    {
+      "id": "followers",
+      "label": "Nuevos seguidores",
+      "value": 540,
+      "unit": "seguidores",
+      "description": "Personas nuevas se sumaron a la aventura."
+    },
+    {
+      "id": "stream-hours",
+      "label": "Horas transmitidas",
+      "value": 448,
+      "unit": "horas",
+      "description": "Tiempo en directo compartido durante el año."
+    },
+    {
+      "id": "hours-watched",
+      "label": "Horas vistas",
+      "value": 5200,
+      "unit": "horas",
+      "description": "Horas de contenido vistas por la comunidad."
+    },
+    {
+      "id": "active-days",
+      "label": "Días activos",
+      "value": 212,
+      "unit": "días",
+      "description": "Días del año con actividad en directo."
+    },
+    {
+      "id": "tiktok-followers",
+      "label": "Nuevos seguidores en TikTok",
+      "value": 7500,
+      "unit": "seguidores",
+      "description": "Personas que se sumaron a la comunidad en TikTok durante 2026."
+    }
+  ],
+  "currentFollowers": {
+    "title": "Así estamos hoy",
+    "message": "Y seguimos creciendo.",
+    "platforms": [
+      {
+        "name": "Twitch",
+        "value": "1K"
+      },
+      {
+        "name": "TikTok",
+        "value": "15K"
+      }
+    ]
+  }
+}

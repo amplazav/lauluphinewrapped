@@ -1,0 +1,449 @@
+@media (min-width: 1400px) {
+  .scene {
+    padding-inline: 66px;
+  }
+}
+
+@media (max-width: 760px) {
+  .wrapped {
+    min-height: 100svh;
+  }
+
+  .topbar {
+    min-height: 74px;
+    grid-template-columns: 1fr auto;
+    gap: 8px 12px;
+    padding: 11px 16px 8px;
+  }
+
+  .wordmark {
+    min-width: 0;
+    gap: 6px;
+    font-size: .6rem;
+    letter-spacing: .1em;
+  }
+
+  .topbar__right {
+    gap: 7px;
+  }
+
+  .music-control audio {
+    width: 83px;
+    height: 27px;
+  }
+
+  .motion-toggle {
+    min-width: 58px;
+    min-height: 32px;
+    padding-inline: 7px;
+    font-size: .52rem;
+  }
+
+  .progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    max-width: none;
+    gap: 2px;
+  }
+
+  .progress__segment {
+    height: 2px;
+  }
+
+  .book-stage {
+    padding: 2px 10px 6px;
+  }
+
+  .book-frame {
+    width: min(94vw, 470px);
+    height: min(70svh, calc(100svh - 188px), 700px);
+    min-height: 300px;
+    filter: drop-shadow(0 17px 25px rgb(105 66 94 / 17%));
+  }
+
+  .scene {
+    gap: 13px;
+    padding: 35px 27px 44px;
+  }
+
+  .scene-frame {
+    inset: 12px;
+  }
+
+  .scene-index {
+    right: 25px;
+    bottom: 18px;
+    font-size: .46rem;
+  }
+
+  .scene--welcome {
+    justify-content: center;
+  }
+
+  .welcome-copy {
+    max-width: 100%;
+  }
+
+  .scene--welcome h1 {
+    font-size: clamp(3rem, 13vw, 5.2rem);
+  }
+
+  .scene--welcome h1 strong {
+    font-size: .22em;
+  }
+
+  .scene-description {
+    font-size: .82rem;
+  }
+
+  .welcome-illustration {
+    right: -3%;
+    bottom: 7%;
+    width: min(53%, 230px);
+    opacity: .38;
+  }
+
+  .welcome-hint {
+    margin-top: 19px;
+    font-size: .53rem;
+  }
+
+  .stat-copy {
+    max-width: 100%;
+  }
+
+  .stat-label {
+    margin-top: 16px;
+    font-size: 1rem;
+  }
+
+  .stat-value {
+    font-size: clamp(5rem, 24vw, 8rem);
+  }
+
+  .stat-illustration {
+    right: -14%;
+    bottom: 13%;
+    width: 125px;
+    height: 125px;
+    opacity: .62;
+  }
+
+  .scene--games,
+  .scene--podium,
+  .scene--awards-overview,
+  .scene--award-page,
+  .scene--greetings {
+    gap: 12px;
+    padding-top: 28px;
+  }
+
+  .scene--games .section-copy h2,
+  .scene--awards-overview .section-copy h2,
+  .scene--social-growth .section-copy h2 {
+    margin-block: 5px 8px;
+    font-size: clamp(2.8rem, 12vw, 4.1rem);
+  }
+
+  .scene--games .section-copy {
+    max-width: 100%;
+  }
+
+  .scene--games .section-copy .eyebrow {
+    font-size: .57rem;
+  }
+
+  .scene--games .scene-description {
+    font-size: .7rem;
+    line-height: 1.5;
+  }
+
+  .game-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 4px;
+  }
+
+  .game-overview__item {
+    min-height: 43px;
+    gap: 6px;
+    padding: 6px 7px;
+    border-radius: 3px 9px;
+  }
+
+  .game-overview__name {
+    font-size: .61rem;
+  }
+
+  .game-overview__flower {
+    font-size: .8rem;
+  }
+
+  .podium-heading h2,
+  .award-page__heading h2,
+  .greetings-heading h2 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+  }
+
+  .podium-heading .eyebrow,
+  .award-page__heading .eyebrow,
+  .greetings-heading .eyebrow {
+    font-size: .53rem;
+    letter-spacing: .1em;
+  }
+
+  .podium-page,
+  .greetings-heading__counter {
+    font-size: .53rem;
+  }
+
+  .podium-grid {
+    gap: 6px;
+    margin-top: 0;
+  }
+
+  .game-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 10px;
+    padding: 4px 2px;
+  }
+
+  .game-card__frame {
+    min-height: 66px;
+    max-height: 95px;
+    padding: 3px;
+    border-width: 1px;
+  }
+
+  .game-card__rank {
+    font-size: .47rem;
+  }
+
+  .game-card__category {
+    margin: 2px 0;
+    font-size: .44rem;
+  }
+
+  .game-card h3 {
+    margin: 3px 0;
+    font-size: .73rem;
+    line-height: 1.15;
+  }
+
+  .game-card__stats {
+    gap: 6px;
+    font-size: .5rem;
+  }
+
+  .game-card__stats strong {
+    font-size: .95rem;
+  }
+
+  .game-card__fallback strong {
+    font-size: .4rem;
+  }
+
+  .moment-copy {
+    max-width: 100%;
+  }
+
+  .moment-copy .eyebrow {
+    font-size: .55rem;
+  }
+
+  .moment-copy h2 {
+    max-width: 10ch;
+    margin-block: 9px;
+    font-size: clamp(2.9rem, 12vw, 4.5rem);
+  }
+
+  .moment-copy .scene-description {
+    max-width: 34ch;
+    font-size: .78rem;
+  }
+
+  .moment-link {
+    min-height: 38px;
+    margin-top: 11px;
+    font-size: .68rem;
+  }
+
+  .moment-illustration {
+    right: -13%;
+    bottom: 5%;
+    width: min(65%, 235px);
+    opacity: .27;
+  }
+
+  .award-card {
+    width: 100%;
+    gap: 9px;
+    padding: 18px 14px;
+  }
+
+  .award-card__category {
+    font-size: clamp(2.4rem, 10vw, 3.6rem);
+  }
+
+  .award-card__description {
+    font-size: .7rem;
+  }
+
+  .award-finalist {
+    font-size: .73rem;
+  }
+
+  .award-winner {
+    font-size: clamp(1.3rem, 5vw, 1.8rem);
+  }
+
+  .reveal-button {
+    min-height: 39px;
+    font-size: .68rem;
+  }
+
+  .greeting-grid {
+    gap: 8px;
+  }
+
+  .greeting-envelope {
+    min-height: clamp(72px, 13svh, 100px);
+    padding: 8px 5px;
+  }
+
+  .greeting-envelope__name {
+    font-size: clamp(1.2rem, 6vw, 1.8rem);
+  }
+
+  .social-growth__cards {
+    gap: 8px;
+  }
+
+  .social-growth__card {
+    min-height: 120px;
+    gap: 3px;
+  }
+
+  .social-growth__card > span {
+    font-size: .66rem;
+  }
+
+  .social-growth__card strong {
+    font-size: clamp(3rem, 15vw, 4.2rem);
+  }
+
+  .social-growth__card small {
+    font-size: .56rem;
+  }
+
+  .final-copy h2,
+  .community-thanks__copy h2 {
+    font-size: clamp(3.2rem, 13vw, 4.6rem);
+  }
+
+  .community-thanks__copy h2 {
+    margin-block: 8px;
+    font-size: clamp(1.9rem, 8vw, 2.45rem);
+  }
+
+  .final-stats {
+    gap: 13px;
+    margin-top: 20px;
+  }
+
+  .final-stats strong {
+    font-size: 1.08rem;
+  }
+
+  .final-stats small {
+    font-size: .48rem;
+    letter-spacing: .06em;
+  }
+
+  .community-thanks__names {
+    gap: 4px 8px;
+    margin-top: 8px;
+  }
+
+  .community-thanks__names li {
+    min-height: 36px;
+    padding: 3px 2px;
+    font-size: clamp(1.2rem, 5vw, 1.55rem);
+  }
+
+  .story-controls {
+    min-height: 66px;
+    gap: 8px;
+    padding: 8px 14px 14px;
+  }
+
+  .nav-button {
+    min-width: 45px;
+    min-height: 40px;
+    gap: 5px;
+    padding-inline: 10px;
+  }
+
+  .nav-label,
+  .keyboard-hint {
+    font-size: .49rem;
+  }
+
+  .keyboard-hint {
+    text-align: center;
+  }
+}
+
+@media (max-width: 390px) {
+  .wordmark {
+    font-size: .53rem;
+  }
+
+  .motion-toggle {
+    min-width: 51px;
+    gap: 4px;
+    font-size: .46rem;
+  }
+
+  .music-control audio {
+    width: 70px;
+  }
+
+  .book-frame {
+    width: min(96vw, 440px);
+  }
+
+  .scene {
+    padding-inline: 22px;
+  }
+
+  .scene--games,
+  .scene--podium,
+  .scene--awards-overview,
+  .scene--award-page,
+  .scene--greetings {
+    padding-inline: 22px;
+  }
+
+  .game-overview {
+    gap: 5px;
+  }
+
+  .game-overview__item {
+    min-height: 39px;
+  }
+
+  .game-overview__name {
+    font-size: .55rem;
+  }
+
+  .keyboard-hint {
+    max-width: 108px;
+    font-size: .43rem;
+  }
+
+  .nav-button {
+    min-width: 41px;
+    padding-inline: 8px;
+  }
+}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1b0d10">
+    <meta name="description" content="Lauluphine Wrapped 2026: un año de streams, juegos y comunidad.">
+    <title>Lauluphine Wrapped 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=IM+Fell+English+SC&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/src/Style/stPageFlip.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/antique-preview.css">
+    <script>
+      if (window.location.protocol === "file:") {
+        document.documentElement.classList.add("file-preview");
+        document.addEventListener("DOMContentLoaded", () => {
+          document.querySelector(".loading-state").hidden = true;
+          document.querySelector("#file-preview-notice").hidden = false;
+        });
+      } else {
+        const dependencies = [
+          "https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js",
+          "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+          "https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+        ];
+        const loadScript = (src) => new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = src;
+          script.onload = resolve;
+          script.onerror = () => reject(new Error(`No se pudo cargar ${src}`));
+          document.head.append(script);
+        });
+        const startApp = () => {
+          loadScript(dependencies[0])
+            .then(() => loadScript(dependencies[1]))
+            .then(() => loadScript(dependencies[2]))
+            .then(() => {
+              const appScript = document.createElement("script");
+              appScript.type = "module";
+              appScript.src = "./js/app.js";
+              document.head.append(appScript);
+            })
+            .catch((error) => {
+              console.error(error);
+              document.querySelector("#book").innerHTML = `
+                <div class="error-state" role="alert">
+                  <h1>No pudimos abrir el libro</h1>
+                  <p>Comprueba tu conexión para cargar las animaciones y vuelve a intentarlo.</p>
+                </div>`;
+            });
+        };
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", startApp, { once: true });
+        } else {
+          startApp();
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="wrapped" id="wrapped" aria-label="Lauluphine Wrapped">
+      <div class="storybook-backdrop" aria-hidden="true">
+        <div class="candle-glow"></div>
+        <div class="ambient-decoration" id="ambient-decoration"></div>
+      </div>
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Lauluphine Wrapped, inicio">
+          <span class="wordmark__icon" aria-hidden="true">✧</span>
+          <span id="brand-name">LAULUPHINE</span>
+          <span class="wordmark__year" id="brand-year"></span>
+        </a>
+        <div class="progress" id="progress" role="group" aria-label="Progreso de la presentación"></div>
+        <div class="topbar__right">
+          <div id="music-control" class="music-control"></div>
+          <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" aria-label="Activar animaciones" title="Activar animaciones">
+            <span class="motion-toggle__icon" aria-hidden="true">✧</span>
+            <span class="motion-toggle__state">OFF</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="book-stage" aria-label="Libro interactivo">
+        <div class="book-frame">
+          <div class="storybook" id="book" aria-label="Lauluphine Wrapped 2026">
+            <div class="loading-state" role="status">
+              <span class="loading-orbit" aria-hidden="true"></span>
+              <p>Preparando tu año...</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <dialog class="community-greeting-dialog" id="greeting-dialog" aria-labelledby="greeting-dialog-name" aria-describedby="greeting-dialog-message">
+        <button class="community-greeting-dialog__close" type="button" aria-label="Cerrar saludo">×</button>
+        <p class="eyebrow">UN MENSAJE PARA LAULUPHINE</p>
+        <h2 id="greeting-dialog-name"></h2>
+        <div
+          id="greeting-dialog-message"
+          class="community-greeting-dialog__message"
+          role="region"
+          aria-label="Mensaje de la comunidad"
+          tabindex="0"
+        ></div>
+      </dialog>
+      <dialog class="expediente-dialog" id="expediente-dialog" aria-labelledby="expediente-dialog-title" aria-describedby="expediente-dialog-note">
+        <div class="expediente-dialog__folder">
+          <span class="expediente-dialog__flap" aria-hidden="true"></span>
+          <button class="expediente-dialog__close" type="button" aria-label="Cerrar expediente">×</button>
+          <div class="expediente-dialog__layout">
+            <figure class="expediente-dialog__photo">
+              <img class="expediente-image" id="expediente-dialog-image" alt="">
+              <span class="expediente-photo__lost" id="expediente-dialog-lost" hidden>Archivo perdido</span>
+              <span class="expediente-photo__clip" aria-hidden="true"></span>
+            </figure>
+            <section class="expediente-dialog__details" aria-live="polite">
+              <p class="eyebrow">ARCHIVOS DEL 2026</p>
+              <p class="expediente-dialog__number" id="expediente-dialog-number"></p>
+              <h2 id="expediente-dialog-title"></h2>
+              <p class="expediente-dialog__note" id="expediente-dialog-note"></p>
+              <span class="expediente-dialog__stamp">CLASIFICADO</span>
+              <nav class="expediente-dialog__navigation" aria-label="Navegar expedientes">
+                <button class="expediente-dialog__previous" type="button" aria-label="Expediente anterior">← Anterior</button>
+                <button class="expediente-dialog__next" type="button" aria-label="Expediente siguiente">Siguiente →</button>
+              </nav>
+            </section>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="award-diploma-dialog" id="award-diploma-dialog" aria-labelledby="award-diploma-winner" aria-describedby="award-diploma-category">
+        <button class="award-diploma-dialog__close" type="button" aria-label="Cerrar diploma">×</button>
+        <div class="award-diploma">
+          <img src="./assets/diploma.png" alt="Diploma oficial de Lauluphine Awards" decoding="async">
+          <div class="award-diploma__text">
+            <p id="award-diploma-category"></p>
+            <p id="award-diploma-winner"></p>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="special-poster-dialog" id="special-poster-dialog" aria-label="Póster desde la mansión ampliado">
+        <button class="special-poster-dialog__close" type="button" aria-label="Cerrar póster">×</button>
+        <span class="special-poster-dialog__decoration special-poster-dialog__decoration--heart" aria-hidden="true">♥</span>
+        <span class="special-poster-dialog__decoration special-poster-dialog__decoration--kiss" aria-hidden="true">💋</span>
+        <span class="special-poster-dialog__decoration special-poster-dialog__decoration--heart-two" aria-hidden="true">♥</span>
+        <div class="special-poster-dialog__image-wrap">
+          <img class="special-poster-dialog__image" alt="">
+          <span class="special-poster-dialog__lost" hidden>Archivo perdido</span>
+        </div>
+      </dialog>
+      <nav class="story-controls" aria-label="Navegación de historias">
+        <button class="nav-button nav-button--previous" id="previous" type="button" aria-label="Historia anterior">
+          <span aria-hidden="true">←</span><span class="nav-label">ANTERIOR</span>
+        </button>
+        <p class="keyboard-hint">USA <kbd>←</kbd> <kbd>→</kbd> PARA EXPLORAR</p>
+        <button class="nav-button nav-button--next" id="next" type="button" aria-label="Siguiente historia">
+          <span class="nav-label">SIGUIENTE</span><span aria-hidden="true">→</span>
+        </button>
+      </nav>
+      <p class="sr-only" id="scene-announcement" aria-live="polite"></p>
+      <div class="file-preview-notice" id="file-preview-notice" role="status" hidden>
+        <span class="file-preview-notice__icon" aria-hidden="true">✧</span>
+        <h1>¡Ya casi empieza la magia!</h1>
+        <p>Para cargar las historias y sus archivos JSON, cierra esta pestaña y haz doble clic en <strong>iniciar-wrapped.bat</strong>.</p>
+        <p>Ese archivo abrirá el Wrapped en tu navegador sin cambiar ni subir tus datos.</p>
+      </div>
+    </main>
+  </body>
+</html>

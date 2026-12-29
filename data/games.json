@@ -1,0 +1,225 @@
+{
+  "title": "Tus mundos de juego",
+  "games": [
+    {
+      "id": "league-of-legends",
+      "name": "League of Legends",
+      "hours": 64.3,
+      "percentage": 14.4,
+      "followersPerHour": 0.9,
+      "lastStreamDate": "2026-12-25",
+      "coverUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779_IGDB-108x144.jpg",
+      "category": "MOBA",
+      "ranking": "top"
+    },
+    {
+      "id": "resident-evil-requiem",
+      "name": "RESIDENT EVIL: requiem",
+      "hours": 50.9,
+      "percentage": 11.4,
+      "followersPerHour": 1.4,
+      "lastStreamDate": "2026-08-10",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "resident-evil-4",
+      "name": "Resident Evil 4",
+      "hours": 32.0,
+      "percentage": 7.1,
+      "followersPerHour": 0.8,
+      "lastStreamDate": "2026-03-29",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "silent-hill-2",
+      "name": "SILENT HILL 2",
+      "hours": 26.1,
+      "percentage": 5.8,
+      "followersPerHour": 0.9,
+      "lastStreamDate": "2026-04-24",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "resident-evil-village",
+      "name": "Resident Evil Village",
+      "hours": 23.9,
+      "percentage": 5.3,
+      "followersPerHour": 1.5,
+      "lastStreamDate": "2026-07-26",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "the-last-of-us-part-ii-remastered",
+      "name": "The Last of Us Part II",
+      "hours": 22.8,
+      "percentage": 5.1,
+      "followersPerHour": 0,
+      "lastStreamDate": "2026-09-07",
+      "coverUrl": "",
+      "category": "Aventura",
+      "ranking": "top"
+    },
+    {
+      "id": "resident-evil-3",
+      "name": "Resident Evil 3",
+      "hours": 21.2,
+      "percentage": 4.7,
+      "followersPerHour": 0.9,
+      "lastStreamDate": "2026-10-19",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "the-evil-within-2",
+      "name": "The Evil Within 2",
+      "hours": 19.0,
+      "percentage": 4.2,
+      "followersPerHour": 0.5,
+      "lastStreamDate": "2026-02-07",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "pragmata",
+      "name": "PRAGMATA",
+      "hours": 18.4,
+      "percentage": 4.1,
+      "followersPerHour": 0.5,
+      "lastStreamDate": "2026-05-07",
+      "coverUrl": "",
+      "category": "Acción",
+      "ranking": "top"
+    },
+    {
+      "id": "clive-barkers-hellraiser-revival",
+      "name": "Clive Barker's Hellraiser",
+      "hours": 17.4,
+      "percentage": 3.9,
+      "followersPerHour": 0.4,
+      "lastStreamDate": "2026-11-05",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "top"
+    },
+    {
+      "id": "crisol-theater-of-idols",
+      "name": "Crisol: Theater of Idols",
+      "hours": 2.9,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-09-18",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "fortnite",
+      "name": "Fortnite",
+      "hours": 2.4,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-11-17",
+      "coverUrl": "",
+      "category": "Battle Royale",
+      "ranking": "least"
+    },
+    {
+      "id": "visage",
+      "name": "Visage",
+      "hours": 2.1,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-08-11",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "dead-space",
+      "name": "Dead Space",
+      "hours": 2.1,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-03-11",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "poppy-playtime",
+      "name": "Poppy Playtime",
+      "hours": 2.1,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-03-10",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "ad-infinitum",
+      "name": "Ad Infinitum",
+      "hours": 1.9,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-09-16",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "call-of-duty",
+      "name": "Call of Duty",
+      "hours": 1.4,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-11-06",
+      "coverUrl": "",
+      "category": "Shooter",
+      "ranking": "least"
+    },
+    {
+      "id": "grand-theft-auto-v",
+      "name": "Grand Theft Auto V",
+      "hours": 0.9,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-12-15",
+      "coverUrl": "",
+      "category": "Mundo abierto",
+      "ranking": "least"
+    },
+    {
+      "id": "the-sinking-city-2",
+      "name": "The Sinking City 2",
+      "hours": 0.7,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-11-09",
+      "coverUrl": "",
+      "category": "Terror",
+      "ranking": "least"
+    },
+    {
+      "id": "gartic-phone",
+      "name": "Gartic Phone",
+      "hours": 0.4,
+      "percentage": null,
+      "followersPerHour": null,
+      "lastStreamDate": "2026-08-04",
+      "coverUrl": "",
+      "category": "Casual",
+      "ranking": "least"
+    }
+  ]
+}
