@@ -186,47 +186,10 @@ export function renderGamePodium({ games, firstRank, pageNumber, totalPages, moo
             </div>
             <div class="game-card__stats">
               <strong>${formatValue(game.hours)} <small>h</small></strong>
-              ${Number.isFinite(game.percentage) ? `<span>${formatValue(game.percentage)}% del stream</span>` : ""}
             </div>
           </div>
         </article>`).join("")}</div>
       <span class="scene-index">${String(firstRank).padStart(2, "0")} — ${String(lastRank).padStart(2, "0")}</span>
-    </article>`;
-}
-
-export function renderMoment({ moment, index, total }) {
-  const position = String(index + 1).padStart(2, "0");
-  const url = safeHttpUrl(moment.url);
-  return `
-    <article class="scene scene--moment">
-      <div class="scene-frame" aria-hidden="true"></div>
-      <div class="moment-copy">
-        <p class="eyebrow page-reveal">UN MOMENTO DEL AÑO · ${position} / ${String(total).padStart(2, "0")}</p>
-        <h2 class="page-reveal">${escapeHtml(moment.moment || "Momento para recordar")}</h2>
-        ${moment.description ? `<p class="scene-description page-reveal">${escapeHtml(moment.description)}</p>` : ""}
-        ${url ? `<a class="moment-link page-reveal" href="${url}" target="_blank" rel="noopener noreferrer">Ver este momento <span aria-hidden="true">↗</span></a>` : ""}
-      </div>
-      <svg class="moment-illustration page-reveal" viewBox="0 0 280 240" aria-hidden="true">
-        <path d="M29 198c37-40 64-29 98-14 40 17 66 17 123-15" fill="none" stroke="#c6a879" stroke-width="4" stroke-linecap="round"/>
-        <path d="M72 181v-49h28v49m68-1v-72h30v72" fill="#f0dce9" stroke="#b68e62" stroke-width="4"/>
-        <path d="m57 132 30-31 30 31m33-21 35-42 35 42" fill="#fff7ea" stroke="#b68e62" stroke-width="4" stroke-linejoin="round"/>
-        <path d="m137 40 5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#ddb957"/>
-        <circle cx="228" cy="53" r="7" fill="#d9a8c8"/><circle cx="48" cy="74" r="5" fill="#d9a8c8"/>
-      </svg>
-      <span class="scene-index">${position} / ${String(total).padStart(2, "0")}</span>
-    </article>`;
-}
-
-export function renderEmptyMoments(title) {
-  return `
-    <article class="scene scene--moment">
-      <div class="scene-frame" aria-hidden="true"></div>
-      <div class="moment-copy">
-        <p class="eyebrow">PAUSA EL TIEMPO</p>
-        <h2>${escapeHtml(title)}</h2>
-        <p class="scene-description">Aún no hay momentos registrados en moments.json.</p>
-      </div>
-      <span class="scene-index">00 MOMENTOS</span>
     </article>`;
 }
 
@@ -462,6 +425,29 @@ function getBirthdaySongDetails(value) {
   return { type: "unsupported", url: "", videoId: "" };
 }
 
+function renderSpecialImageButton({ image, alt, label, imageClass }) {
+  if (!image) return `<span class="special-image__lost">Archivo perdido</span>`;
+
+  return `
+    <button
+      class="special-image-button"
+      type="button"
+      data-no-flip
+      data-special-image="${image}"
+      data-special-alt="${escapeHtml(alt)}"
+      aria-label="${escapeHtml(label)}"
+    >
+      <img
+        class="${imageClass} special-image"
+        src="${image}"
+        alt="${escapeHtml(alt)}"
+        loading="lazy"
+        decoding="async"
+      >
+      <span class="special-image__lost" hidden>Archivo perdido</span>
+    </button>`;
+}
+
 export function renderBirthdaySpecial(birthday, page, totalPages) {
   const portrait = birthday.portrait || {};
   const cake = birthday.cake || {};
@@ -481,14 +467,20 @@ export function renderBirthdaySpecial(birthday, page, totalPages) {
       <h2 class="page-reveal">${escapeHtml(birthday.title || "¡Feliz cumpleaños!")}</h2>
       <div class="birthday-special__images">
         <figure class="birthday-special__image-wrap">
-          ${portraitUrl
-            ? `<img class="birthday-special__image special-image" src="${portraitUrl}" alt="${escapeHtml(portrait.alt || "Retrato de cumpleaños")}" loading="lazy" decoding="async"><span class="special-image__lost" hidden>Archivo perdido</span>`
-            : `<span class="special-image__lost">Archivo perdido</span>`}
+          ${renderSpecialImageButton({
+            image: portraitUrl,
+            alt: portrait.alt || "Retrato de cumpleaños",
+            label: "Ampliar retrato de cumpleaños",
+            imageClass: "birthday-special__image"
+          })}
         </figure>
         <figure class="birthday-special__image-wrap birthday-special__image-wrap--cake">
-          ${cakeUrl
-            ? `<img class="birthday-special__image special-image" src="${cakeUrl}" alt="${escapeHtml(cake.alt || "Pastel de cumpleaños")}" loading="lazy" decoding="async"><span class="special-image__lost" hidden>Archivo perdido</span>`
-            : `<span class="special-image__lost">Archivo perdido</span>`}
+          ${renderSpecialImageButton({
+            image: cakeUrl,
+            alt: cake.alt || "Pastel de cumpleaños",
+            label: "Ampliar pastel de cumpleaños",
+            imageClass: "birthday-special__image"
+          })}
         </figure>
       </div>
       <p class="birthday-special__message page-reveal">${escapeHtml(birthday.message || "")}</p>
@@ -522,9 +514,12 @@ export function renderAchievementSpecial(achievement, page, totalPages) {
       <p class="eyebrow page-reveal">NUEVO LOGRO</p>
       <h2 class="page-reveal">${escapeHtml(achievement.title || "Logro desbloqueado")}</h2>
       <div class="achievement-special__plaque-wrap">
-        ${image
-          ? `<img class="achievement-special__plaque special-image" src="${image}" alt="${escapeHtml(achievement.alt || "Placa de logro")}" loading="lazy" decoding="async"><span class="special-image__lost" hidden>Archivo perdido</span>`
-          : `<span class="special-image__lost">Archivo perdido</span>`}
+        ${renderSpecialImageButton({
+          image,
+          alt: achievement.alt || "Placa de logro",
+          label: "Ampliar placa del logro",
+          imageClass: "achievement-special__plaque"
+        })}
       </div>
       <p class="achievement-special__message page-reveal">${escapeHtml(achievement.message || "")}</p>
       <span class="scene-index">${String(page).padStart(2, "0")} / ${String(totalPages).padStart(2, "0")} · LOGRO</span>

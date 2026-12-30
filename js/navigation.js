@@ -472,11 +472,12 @@ export function createNavigation({
     awardDiplomaDialog.showModal();
   };
 
-  const showSpecialPoster = (button) => {
+  const showSpecialImage = (button) => {
     const image = specialPosterDialog.querySelector(".special-poster-dialog__image");
     const lost = specialPosterDialog.querySelector(".special-poster-dialog__lost");
-    const source = button.dataset.posterImage || "";
-    image.alt = button.dataset.posterAlt || "Póster de la mansión";
+    const source = button.dataset.posterImage || button.dataset.specialImage || "";
+    image.alt = button.dataset.posterAlt || button.dataset.specialAlt || "Imagen de la historia";
+    specialPosterDialog.classList.toggle("is-poster", button.hasAttribute("data-special-poster"));
     image.hidden = !source;
     lost.hidden = Boolean(source);
     if (source) image.src = source;
@@ -673,9 +674,9 @@ export function createNavigation({
       stepPosterGallery(posterStepButton);
       return;
     }
-    const posterButton = event.target.closest("[data-special-poster]");
-    if (posterButton) {
-      showSpecialPoster(posterButton);
+    const specialImageButton = event.target.closest("[data-special-poster], [data-special-image]");
+    if (specialImageButton) {
+      showSpecialImage(specialImageButton);
       return;
     }
     const birthdayButton = event.target.closest(".birthday-song-button");
@@ -744,6 +745,7 @@ export function createNavigation({
     image.removeAttribute("src");
     image.hidden = true;
     specialPosterDialog.querySelector(".special-poster-dialog__lost").hidden = true;
+    specialPosterDialog.classList.remove("is-poster");
   });
 
   const handleBookImageError = (event) => {

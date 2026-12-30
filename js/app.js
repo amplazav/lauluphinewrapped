@@ -18,11 +18,9 @@ import {
   renderFinal,
   renderGamePodium,
   renderGameRanking,
-  renderEmptyMoments,
   renderExpedientes,
   renderLetterIntroduction,
   renderLetterPages,
-  renderMoment,
   renderAchievementSpecial,
   renderNewYearSpecial,
   renderSpecialPosters,
@@ -132,26 +130,6 @@ function appendCommunityGreetings(scenes, greetings) {
   }
 }
 
-function appendMomentScenes(scenes, title, moments) {
-  if (moments.length === 0) {
-    scenes.push({
-      name: "moments",
-      title,
-      html: renderEmptyMoments(title)
-    });
-    return;
-  }
-
-  moments.forEach((moment, index) => {
-    const position = index + 1;
-    scenes.push({
-      name: "moment",
-      title: moment.moment || `Momento ${position}`,
-      html: renderMoment({ moment, index, total: moments.length })
-    });
-  });
-}
-
 function appendSpecialScenes(scenes, specials) {
   const mansion = specials.mansion || {};
   const posters = Array.isArray(mansion.posters) ? mansion.posters : [];
@@ -232,12 +210,6 @@ function buildScenes(data) {
   const games = Array.isArray(data.games.games) ? data.games.games : [];
   appendGameSection(scenes, getRankedGames(games).slice(0, 10));
   appendGameSection(scenes, getLeastPlayedGames(games, 10), "graveyard");
-
-  appendMomentScenes(
-    scenes,
-    data.moments.title || "Momentos para recordar",
-    Array.isArray(data.moments.items) ? data.moments.items : []
-  );
 
   appendAwardSection(
     scenes,

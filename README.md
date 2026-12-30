@@ -30,7 +30,7 @@ No se muestran las estadísticas generales de audiencia promedio, pico de espect
 
 - `statistics.json`: lista `items` con `id`, `label`, `value`, `unit` y `description`.
 - `statistics.json` también puede incluir `currentFollowers` para mostrar los totales actuales de cada plataforma en una historia separada.
-- `moments.json`: cada elemento genera una historia independiente con el momento, su descripción y una URL opcional.
+- `moments.json`: se conserva como datos, pero la sección de momentos no se carga ni se muestra actualmente.
 - `assets/premios.csv`: fuente de los premios. Cada sección del CSV abre una página con el trofeo; después aparecen sus premios, con finalistas tomados de `opciones` y ganador de `ganador`. Al revelar, un trazo de sangre tacha progresivamente a quienes no ganan y aparece el ganador en dorado. Si el ganador no está definido, aparece “Aún es un secreto”. Tras revelar uno, se habilita “Ver Premio” y se genera el diploma usando `assets/diploma.png`.
 - `community.json`: lista `greetings` con nombre y saludo; muestra cinco sobres por historia y abre cada saludo en un modal fuera del libro. La historia final de agradecimiento destaca los nombres de quienes enviaron saludos.
 - `letter.json`: contiene el texto introductorio y la carta comunitaria. La introducción ocupa una historia y la carta se muestra en dos páginas; el contenido no se duplica en JavaScript.
@@ -100,21 +100,6 @@ Puedes adjuntar los archivos `.json` o pegar su contenido en bloques separados i
       "percentage": 12,
       "coverUrl": "https://ejemplo.com/portada.jpg",
       "category": "Aventura"
-    }
-  ]
-}
-```
-
-`moments.json` — repite los elementos que tengas. `url` es opcional; si se incluye, aparece un enlace para abrirlo.
-
-```json
-{
-  "title": "Momentos para recordar",
-  "items": [
-    {
-      "moment": "Nombre del momento",
-      "description": "Qué pasó en ese momento.",
-      "url": "https://ejemplo.com/video"
     }
   ]
 }

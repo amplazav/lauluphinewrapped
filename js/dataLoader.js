@@ -3,7 +3,6 @@ const dataFiles = {
   statistics: "../data/statistics.json",
   games: "../data/games.json",
   awards: "../assets/premios.csv",
-  moments: "../data/moments.json",
   community: "../data/community.json",
   letter: "../data/letter.json",
   expedientes: "../data/expedientes.json",
