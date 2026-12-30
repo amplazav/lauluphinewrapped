@@ -26,6 +26,11 @@ function safeHttpUrl(value) {
   }
 }
 
+function communityAudioUrl(value) {
+  if (typeof value !== "string" || !/\.mp3$/i.test(value.trim().split(/[?#]/, 1)[0])) return "";
+  return safeHttpUrl(value);
+}
+
 export function renderBookCover(profile) {
   return `
     <div class="book-cover book-cover--front">
@@ -290,20 +295,24 @@ export function renderCommunityGreetingGroup({ greetings, page, totalPages }) {
         <span class="greetings-heading__counter">${String(page).padStart(2, "0")} / ${String(totalPages).padStart(2, "0")}</span>
       </header>
       <div class="greeting-grid">
-        ${greetings.map((item, index) => `
-          <button
-            class="greeting-envelope page-reveal"
-            type="button"
-            aria-haspopup="dialog"
-            aria-label="Abrir saludo de ${escapeHtml(item.name || "la comunidad")}"
-            data-greeting-name="${escapeHtml(item.name || "Comunidad")}"
-            data-greeting-message="${escapeHtml(item.message || "")}"
-            style="--item-index: ${index}"
-          >
-            <span class="greeting-envelope__flap" aria-hidden="true"></span>
-            <span class="greeting-envelope__name">${escapeHtml(item.name || "Comunidad")}</span>
-            <span class="greeting-envelope__seal" aria-hidden="true">✦</span>
-          </button>`).join("")}
+        ${greetings.map((item, index) => {
+          const audioUrl = communityAudioUrl(item.message);
+          return `
+            <button
+              class="greeting-envelope page-reveal"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="${audioUrl ? "Abrir audio de" : "Abrir saludo de"} ${escapeHtml(item.name || "la comunidad")}"
+              data-greeting-name="${escapeHtml(item.name || "Comunidad")}"
+              data-greeting-message="${audioUrl ? "" : escapeHtml(item.message || "")}"
+              ${audioUrl ? `data-greeting-audio="${audioUrl}"` : ""}
+              style="--item-index: ${index}"
+            >
+              <span class="greeting-envelope__flap" aria-hidden="true"></span>
+              <span class="greeting-envelope__name">${escapeHtml(item.name || "Comunidad")}</span>
+              <span class="greeting-envelope__seal" aria-hidden="true">✦</span>
+            </button>`;
+        }).join("")}
       </div>
       <span class="scene-index">${String(firstGreeting).padStart(2, "0")} — ${String(lastGreeting).padStart(2, "0")} SALUDOS</span>
     </article>`;

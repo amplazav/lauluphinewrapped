@@ -429,7 +429,22 @@ export function createNavigation({
   const showGreeting = (button) => {
     greetingDialog.querySelector("#greeting-dialog-name").textContent = button.dataset.greetingName || "";
     const greetingMessage = greetingDialog.querySelector("#greeting-dialog-message");
-    greetingMessage.textContent = button.dataset.greetingMessage || "";
+    const greetingAudio = greetingDialog.querySelector("#greeting-dialog-audio");
+    greetingAudio.pause();
+    greetingAudio.removeAttribute("src");
+    greetingAudio.load();
+    const audioUrl = button.dataset.greetingAudio || "";
+    if (audioUrl) {
+      greetingMessage.textContent = "";
+      greetingAudio.src = audioUrl;
+      greetingAudio.setAttribute("aria-label", `Audio enviado por ${button.dataset.greetingName || "la comunidad"}`);
+      greetingAudio.hidden = false;
+      greetingDialog.setAttribute("aria-describedby", greetingAudio.id);
+    } else {
+      greetingAudio.hidden = true;
+      greetingMessage.textContent = button.dataset.greetingMessage || "";
+      greetingDialog.setAttribute("aria-describedby", greetingMessage.id);
+    }
     greetingDialog.showModal();
     greetingMessage.scrollTop = 0;
   };
@@ -716,6 +731,12 @@ export function createNavigation({
     if (event.target === greetingDialog) greetingDialog.close();
   });
   greetingDialog.addEventListener("close", () => {
+    const greetingAudio = greetingDialog.querySelector("#greeting-dialog-audio");
+    greetingAudio.pause();
+    greetingAudio.removeAttribute("src");
+    greetingAudio.load();
+    greetingAudio.hidden = true;
+    greetingDialog.setAttribute("aria-describedby", "greeting-dialog-message");
     book.querySelector(".greeting-envelope.is-opening")?.classList.remove("is-opening");
   });
   expedienteDialog.querySelector(".expediente-dialog__close")

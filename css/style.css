@@ -1222,6 +1222,16 @@ a:focus-visible {
   white-space: pre-wrap;
 }
 
+.community-greeting-dialog__audio {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.community-greeting-dialog__audio[hidden] {
+  display: none;
+}
+
 .scene--social-growth .section-copy {
   text-align: center;
 }

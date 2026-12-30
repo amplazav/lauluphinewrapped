@@ -11,7 +11,7 @@
     },
     {
       "name": "WardZord",
-      "message": "❤️ ¡Feliz Año, Lau! Qué bonito haber estado desde aquellos primeros streams y haber vivido tantas cosas en este camino. Hemos tenido risas, momentos increíbles y también nuestras diferencias y discusiones, pero algo que nunca ha cambiado es el cariño y el aprecio que te tengo. De corazón, deseo que este nuevo año venga cargado de oportunidades, sueños cumplidos y muchísimas alegrías. Nunca dudes de lo que eres capaz de lograr, porque sé que estás hecha para grandes cosas y que lo mejor todavía está por venir. Gracias por tantos momentos y por permitirme ser parte de esta historia. ¡Vamos por un año increíble! 🥂❤️"
+      "message": "./assets/carrera.mp3"
     },
     {
       "name": "Carlitos",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Carrera",
-      "message": "Tus reacciones jugando terror son patrimonio de esta comunidad. Gracias por tantos sustos y tantas carcajadas. 😂"
+      "message": "./assets/carrera.mp3"
     },
     {
       "name": "Sebas",
@@ -35,7 +35,11 @@
     },
     {
       "name": "Lili",
-      "message": ""
+      "message": "Mi Lau hermosa te quiero un montón, laucita gracias por regalarme cada día q prendes stream un día completo y hermoso , y por hacerme reír esos días q traigo peso o va mal , la verdad me gusta disfrutar todos esos días contigo y las personitas del stream, por q cada vez q prendes me da un felicidad inmensa JAJAJA disfruto cada momento contigo cada segundo, aprecio cada momento q paso contigo mi Lau ,por q de ti puedo aprender cosas q en día a día fuera del stream no puedo, y la verdad q estar contigo me ha hecho aprender cosas tomar consejos o entender a personas tan bonitas como tú , y espero q nunca cambies tu forma de ser , por q con ser tu misma, haces q las personas de habrán contigo con facilidad, nunca cambies o olvides lo q hace a la verdadera Lau , te quiero y te aprecio un montón mi Lau, con estás pocas palabras no alcanzan para el aprecio q te tengo o como de verdad me quiero expresar contigo, espero y estás pocas palabras expresen lo q quiero decir,q disfrutes este año nuevo con tu familia, besos"
+    },
+    {
+      "name": "Winter",
+      "message": "Feliz fin de año, Lau. Que este cierre te encuentre orgullosa de todo lo que construiste frente a la cámara y, sobre todo, de la persona que eres cuando se apaga el directo. Ver cómo le pones energía, carisma y constancia a cada stream y a cada video ha sido inspirador; sé perfectamente lo que cuesta sostener un ritmo así, editar, leer el chat, lidiar con los días pesados y aun así seguir entregando lo mejor. Ojalá el nuevo año te traiga comunidades más grandes y fieles, colaboraciones que te emocionen, cero burnout y muchísimos momentos fuera de pantalla para descansar y disfrutar con los tuyos. Gracias por compartir tu mundo y por estar ahí. ¡Por un año enorme para ti!"
     }
   ]
 }
