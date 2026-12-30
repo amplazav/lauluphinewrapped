@@ -19,6 +19,7 @@ import {
   renderGamePodium,
   renderGameRanking,
   renderExpedientes,
+  isCommunityAudioMessage,
   renderLetterIntroduction,
   renderLetterPages,
   renderAchievementSpecial,
@@ -118,9 +119,13 @@ function appendAwardSection(scenes, awards) {
 }
 
 function appendCommunityGreetings(scenes, greetings) {
-  const totalPages = Math.ceil(greetings.length / 5);
-  for (let offset = 0; offset < greetings.length; offset += 5) {
-    const group = greetings.slice(offset, offset + 5);
+  const orderedGreetings = [
+    ...greetings.filter(({ message }) => !isCommunityAudioMessage(message)),
+    ...greetings.filter(({ message }) => isCommunityAudioMessage(message))
+  ];
+  const totalPages = Math.ceil(orderedGreetings.length / 5);
+  for (let offset = 0; offset < orderedGreetings.length; offset += 5) {
+    const group = orderedGreetings.slice(offset, offset + 5);
     const page = Math.floor(offset / 5) + 1;
     scenes.push({
       name: "community-greetings",

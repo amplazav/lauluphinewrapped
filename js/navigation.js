@@ -94,6 +94,7 @@ export function createNavigation({
   let birthdaySongAudio = null;
   let birthdayYouTubePlayer = null;
   let birthdayYouTubeApiPromise = null;
+  let communityGreetingsActive = false;
 
   const updateBirthdayButton = (playing) => {
     if (!birthdaySongButton) return;
@@ -389,6 +390,14 @@ export function createNavigation({
 
   const animateVisibleStories = () => {
     const visibleIndices = currentStoryIndices();
+    const greetingsAreVisible = visibleIndices.some(
+      (index) => scenes[index]?.name === "community-greetings"
+    );
+    if (greetingsAreVisible !== communityGreetingsActive) {
+      communityGreetingsActive = greetingsAreVisible;
+      if (communityGreetingsActive) window.wrappedMusicPause?.();
+      else window.wrappedMusicResume?.();
+    }
     const birthdayIsVisible = visibleIndices.includes(birthdayStoryIndex);
     if (birthdayPageActive && !birthdayIsVisible) stopBirthdaySong();
     birthdayPageActive = birthdayIsVisible;

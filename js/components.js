@@ -26,8 +26,12 @@ function safeHttpUrl(value) {
   }
 }
 
+export function isCommunityAudioMessage(value) {
+  return typeof value === "string" && /\.mp3$/i.test(value.trim().split(/[?#]/, 1)[0]);
+}
+
 function communityAudioUrl(value) {
-  if (typeof value !== "string" || !/\.mp3$/i.test(value.trim().split(/[?#]/, 1)[0])) return "";
+  if (!isCommunityAudioMessage(value)) return "";
   return safeHttpUrl(value);
 }
 
