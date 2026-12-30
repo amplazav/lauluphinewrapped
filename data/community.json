@@ -38,6 +38,10 @@
       "message": "./assets/carrera.mp3"
     },
     {
+      "name": "Gomu",
+      "message": "./assets/gomu.mp3"
+    },
+    {
       "name": "WardZord",
       "message": "./assets/alexis.mp3"
     }

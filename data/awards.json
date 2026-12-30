@@ -36,6 +36,12 @@
       "description": "Cuando todo está tranquilo, aparece esta persona y en cuestión de segundos el chat se convierte en un circo.",
       "finalistas": ["Prueba Chispa", "Prueba Cometa", "Prueba Torbellino"],
       "ganador": "Prueba Torbellino"
+    },
+    {
+      "category": "El Pro del",
+      "description": "Cuando todo está tranquilo, aparece esta persona y en cuestión de segundos el chat se convierte en un circo.",
+      "finalistas": ["Prueba Chispa", "Prueba Cometa", "Prueba Torbellino"],
+      "ganador": "Prueba Torbellino"
     }
   ]
 }
